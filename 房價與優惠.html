@@ -64,11 +64,11 @@
 
   .pay{max-width:880px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;}
   .pay .acct{border:1px solid rgba(241,227,207,0.25);padding:34px;}
-  .pay .acct .row2{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(241,227,207,0.16);}
-  .pay .acct .row2:last-child{border-bottom:none;}
-  .pay .acct .k{font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;opacity:0.6;}
-  .pay .acct .v{font-size:17px;font-weight:700;text-align:right;}
-  .pay .acct .v.mono{font-family:var(--grot);letter-spacing:0.04em;}
+  .pay .acct .step{display:flex;gap:18px;padding:16px 0;border-bottom:1px solid rgba(241,227,207,0.16);}
+  .pay .acct .step:last-child{border-bottom:none;}
+  .pay .acct .n{font-family:var(--grot);font-weight:700;font-size:14px;letter-spacing:0.1em;color:#E9C9A6;padding-top:3px;}
+  .pay .acct h3{font-size:18px;font-weight:700;}
+  .pay .acct p{font-size:15px;line-height:1.7;margin-top:6px;opacity:0.9;}
   .pay .alt{padding:34px 0;}
   .pay .alt h4{font-family:var(--mono);font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:0.6;margin-bottom:18px;}
   .pay .alt .chips span{border-color:rgba(241,227,207,0.3);color:var(--cream);background:transparent;}
@@ -188,26 +188,27 @@
   </div>
 </section>
 
-<!-- 付款方式 -->
+<!-- 訂房與付款 -->
 <section class="block block--dark">
   <div class="blockhead">
-    <div class="eyebrow" style="color:#E9C9A6;">Payment</div>
-    <h2>訂金與付款</h2>
-    <p>確認訂房後，請於約定時間內支付訂金以保留日期。<br><span style="font-family:var(--grot);font-size:0.88em;opacity:0.8;">After confirming your booking, please pay the deposit within the agreed time to secure your dates.</span></p>
+    <div class="eyebrow" style="color:#E9C9A6;">Booking &amp; Payment</div>
+    <h2>訂房與付款</h2>
+    <p>訂房與付款程序，一律透過官方 LINE 完成。<br><span style="font-family:var(--grot);font-size:0.88em;opacity:0.8;">All bookings and payments are arranged through our official LINE.</span></p>
   </div>
   <div class="pay">
     <div class="acct">
-      <div class="row2"><span class="k">戶名 Name</span><span class="v">劉奕治</span></div>
-      <div class="row2"><span class="k">銀行 Bank</span><span class="v">永豐銀行 中壢分行</span></div>
-      <div class="row2"><span class="k">代號 Code</span><span class="v mono">807</span></div>
-      <div class="row2"><span class="k">帳號 Account</span><span class="v mono">02400491053506</span></div>
+      <div class="step"><span class="n">01</span><div><h3>LINE 聯絡我們</h3><p>告訴我們入住日期、人數與房間數。<br><span style="font-family:var(--grot);font-size:0.88em;opacity:0.8;">Tell us your dates, number of guests and rooms.</span></p></div></div>
+      <div class="step"><span class="n">02</span><div><h3>確認訂房</h3><p>由我們在 LINE 上確認空房與總價。<br><span style="font-family:var(--grot);font-size:0.88em;opacity:0.8;">We confirm availability and the total price on LINE.</span></p></div></div>
+      <div class="step"><span class="n">03</span><div><h3>支付訂金</h3><p>付款資訊由官方 LINE 提供，請於約定時間內支付訂金以保留日期。<br><span style="font-family:var(--grot);font-size:0.88em;opacity:0.8;">We send payment details on LINE. Please pay the deposit within the agreed time to secure your dates.</span></p></div></div>
     </div>
     <div class="alt">
+      <a class="btn btn--cream" href="https://line.me/ti/p/~0913516760">LINE 訂房 · Book Now →</a>
+      <p style="font-size:14px;opacity:0.75;margin:14px 0 30px;">LINE ID · 0913516760</p>
       <h4>也可使用電子支付</h4>
       <div class="chips">
         <span>iPASS MONEY</span><span>悠遊 Pay</span><span>台灣 Pay</span>
       </div>
-      <p style="font-size:14px;opacity:0.75;margin-top:18px;line-height:1.7;">以上電子支付皆以金融卡進行。確認後請以 Line 與我們對帳。</p>
+      <p style="font-size:14px;opacity:0.75;margin-top:18px;line-height:1.7;">以上電子支付皆以金融卡進行。付款後請以 LINE 與我們對帳。</p>
     </div>
   </div>
 </section>
